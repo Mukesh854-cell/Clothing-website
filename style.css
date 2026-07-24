@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  /* Brand Colors */
+  --color-primary: #8b9e87;
+  --color-primary-dark: #2c3e2d;
+  --color-accent: #c86a4b;
+
+  /* Neutrals */
+  --bg-main: #f8f6f0;
+  --bg-card: #ffffff;
+  --text-main: #1a1a1a;
+  --text-muted: #666666;
+
+  /* Buttons */
+  --btn-bg: #111111;
+  --btn-text: #ffffff;
+  --btn-hover: #2c3e2d;
+
+  /* Fonts */
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+.navbar {
+    background-color: var(--color-primary);
+}
+
+.heading {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    height: 80px;
+}
+
+.logo img {
+    height: 60px;
+    width: 60px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+
+.list ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.list ul li {
+    font-family: var(--font-body);
+    color: var(--text-main);
+    font-weight: 500;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 125ms ease;
+}
+
+ul li:hover {
+    color: var(--bg-main);
+}
+
+.log-in span {
+    font-family: var(--font-body);
+    color: var(--text-main);
+    border: 1px solid black;
+    padding: 8px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.log-in span:hover {
+    color: var(--color-primary);
+    background-color: var(--bg-card);
+    border: none;
+    font-weight: 600;
+}
